@@ -2,11 +2,11 @@
 
 **A lightweight Windows desktop app for Garage: small browser tools in a native window.**
 
-[![Garage Web](https://img.shields.io/badge/Garage_Web-fouadsgarage.github.io%2Fgarage-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://fouadsgarage.github.io/garage/)
-[![Download](https://img.shields.io/badge/Download-Latest_Release-16a34a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fouadsgarage/garage-desktop/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![pywebview](https://img.shields.io/badge/Built_with-pywebview-3b82f6?style=for-the-badge)](https://pywebview.flowrl.com/)
-[![License](https://img.shields.io/badge/License-MIT-3b82f6?style=for-the-badge)](LICENSE)
+[![Garage Web](https://img.shields.io/badge/Garage_Web-fouadsgarage.github.io%2Fgarage-2563eb?style=flat&logo=githubpages&logoColor=white)](https://fouadsgarage.github.io/garage/)
+[![Download](https://img.shields.io/badge/Download-Latest_Release-16a34a?style=flat&logo=github&logoColor=white)](https://github.com/fouadsgarage/garage-desktop/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078d4?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![pywebview](https://img.shields.io/badge/Built_with-pywebview-3b82f6?style=flat)](https://pywebview.flowrl.com/)
+[![License](https://img.shields.io/badge/License-MIT-3b82f6?style=flat)](LICENSE)
 
 ---
 
@@ -186,8 +186,8 @@ The app loads the hosted Garage version; third-party licenses (including the Ubu
 
 **Fouad Salehi**
 
-[![GitHub](https://img.shields.io/badge/GitHub-fouad--salehi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fouad-salehi)
-[![Organization](https://img.shields.io/badge/Org-fouadsgarage-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fouadsgarage)
+[![GitHub](https://img.shields.io/badge/GitHub-fouad--salehi-181717?style=flat&logo=github&logoColor=white)](https://github.com/fouad-salehi)
+[![Organization](https://img.shields.io/badge/Org-fouadsgarage-2563eb?style=flat&logo=github&logoColor=white)](https://github.com/fouadsgarage)
 
 ---
 
